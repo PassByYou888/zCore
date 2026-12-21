@@ -1,0 +1,17 @@
+# zCore
+
+zCore 是 Z 系的基础库单元集合，面向 Object Pascal 应用构建提供公共基础支持；本仓库只保留基础核心单元，不包含网络、图像与 AI 模块。源码位于 `src/`。
+
+## 版权与授权协议
+
+本仓库源码由老张（PassByYou888）编写整理，按根目录 [`LICENSE`](LICENSE) 的 **MIT License** 发布（Copyright (c) 2026 老张）；再分发时请保留版权声明与许可声明。
+
+仓库内包含或整理自以下第三方组件的文件，其原始版权与许可仍归各自权利人，不因根目录 MIT 声明而改变：
+- JsonDataObjects（`src/Z.Delphi.JsonDataObjects.pas`）：MIT，Copyright (c) 2015-2016 Andreas Hausladen。
+- MD5 汇编（`src/Z.MD5.pas`、`Z.MD5_32.asm`、`Z.MD5_64.asm` 等）：Peter Sawatzki / Maxim Masiutin 的公开工作，MPL-2.0 或 LGPL-3.0-or-later 双许可。
+- Blowfish（`src/Z.Cipher.imp_TBlowfish.inc`）：mbed TLS 实现移植，Apache-2.0，Copyright (c) ARM Limited。
+- Serpent（`src/Z.Cipher.imp_TSerpent.inc`）：Serpent 官方参考实现移植，上游未附明确许可文本，列为残余风险。
+- AES 与 Int128（`src/Z.AES.pas`、`src/Z.Int128.pas`）：文件保留 EldoS / Alexander Ionov 与 eStreamSoftware/delphi-int128 的历史来源注释，相关归属与许可状态需继续复核。
+- Snappy（`src/Z.Snappy_Pas.pas`）：Google Snappy 算法的纯 Pascal 实现，算法参考实现为 BSD-3-Clause。
+
+第三方组件的具体许可文本请在使用与再分发前核对；如无明确许可文本的组件，请自行评估或替换。本仓库按“现状”提供，不附带任何专利或权利无瑕疵担保；本节不构成法律意见。
