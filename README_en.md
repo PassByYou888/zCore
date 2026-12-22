@@ -15,3 +15,20 @@ The repository includes or adapts the following third-party components, whose or
 - Snappy (`src/Z.Snappy_Pas.pas`): pure-Pascal implementation of the Google Snappy algorithm; the reference algorithm is BSD-3-Clause.
 
 Verify the specific license terms before use or redistribution; evaluate or replace components lacking explicit license texts. This project is provided "as is", without patent or title warranties; this section is not legal advice.
+
+---
+
+## Technology Systems
+
+Classified by source files:
+
+- Core Library (S01)
+- Script Engine & Pascal VM (S08)
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 169,482
+- Physical lines: 213,132
+- Code files: 133
+- Language breakdown: Pascal 169,067 (99.8%); ASM 415 (0.2%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
