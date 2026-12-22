@@ -4,6 +4,8 @@
 
 zCore is the Z-family foundational unit collection for Object Pascal application builds. This repository keeps only the core foundation units and does not include networking, imaging or AI modules. Source code lives under `src/`.
 
+---
+
 ## Copyright and license
 
 The source in this repository was written or assembled by Lao Zhang (PassByYou888) and is released under the **MIT License** in [`LICENSE`](LICENSE) (Copyright (c) 2026 Lao Zhang). Keep the copyright and license notices when redistributing.
@@ -20,12 +22,20 @@ Verify the specific license terms before use or redistribution; evaluate or repl
 
 ---
 
+## Dependencies
+
+- This repository is a standalone project and declares no mandatory dependency on other repositories in the family; toolchains, third-party components, models and other build/runtime requirements are described in the corresponding sections above.
+
+---
+
 ## Technology Systems
 
 Classified by source files:
 
 - Core Library (S01)
 - Script Engine & Pascal VM (S08)
+
+---
 
 ## Code Statistics
 
@@ -48,3 +58,9 @@ Classified by source files:
 - DeepSeek (deepseek-v4-pro daytime): about ¥814 ($115)
 - Claude (Claude Sonnet 5.5/5.6): about ¥1,752 ($247)
 - GPT (GPT-6.2 Sol): about ¥1,752 ($247)
+
+---
+
+## About the author
+
+**Lao Zhang (QQ: 600585)** — independent developer (PassByYou888), maintaining the Z-family open-source projects. Projects and feedback: <https://github.com/PassByYou888>.
